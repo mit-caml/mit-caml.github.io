@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "Magnitude Invariant Parametrizations Improve Hypernetwork Learning"
 authors: "Jose Javier Gonzalez Ortiz, John Guttag, Adrian Dalca"
-venue: "Preprint"
+venue: "International Conference on Learning Representations (ICLR) 2024"
 external-url: "https://arxiv.org/abs/2304.07645"
 code: "https://github.com/JJGO/hyperlight"
 ---

@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "What is the State of Neural Network Pruning? "
 authors: "Jose Javier Gonzalez Ortiz*, Davis Blalock*, Jonathan Frankle, John Guttag"
-venue: "MLSys 2020"
+venue: "Conference on Machine Learning and Systems (MLSys) 2020"
 external-url: "https://arxiv.org/abs/2003.03033"
 code: "https://github.com/JJGO/shrinkbench"
 slides: "https://josejg.com/slides/shrinkbench_sosp2019-slides.pdf"

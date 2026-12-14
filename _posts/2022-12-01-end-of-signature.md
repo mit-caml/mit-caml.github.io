@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "At the Intersection of Conceptual Art and Deep Learning: The End of Signature "
 authors: "Kathleen M Lewis, Divya M Shanmugam, Jose Javier Gonzalez Ortiz, Agnieszka Kurant, John Guttag"
-venue: "NeurIPS 2022 WBRC Workshop"
+venue: "Conference on Neural Information Processing Systems (NeurIPS) 2022, WBRC Workshop"
 external-url: "https://openreview.net/forum?id=lVJWFV_i2zz"
 slides: "https://listart.mit.edu/art-artists/end-signature-2021-2022"
 ---

@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "Better Aggregation for Test-Time Augmentation"
 authors: "D. Shanmugam, D. Blalock, G. Balakrishnan, J. Guttag"
-venue: "ICCV 2021" 
+venue: "International Conference on Computer Vision (ICCV) 2021"
 external-url: "https://openaccess.thecvf.com/content/ICCV2021/papers/Shanmugam_Better_Aggregation_in_Test-Time_Augmentation_ICCV_2021_paper.pdf"
 slides: "https://dmshanmugam.github.io/pdfs/tta_iccv_slides.pdf"
 poster: "https://dmshanmugam.github.io/pdfs/tta_iccv_poster.pdf"

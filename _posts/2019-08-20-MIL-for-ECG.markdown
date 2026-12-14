@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "Multiple Instance Learning for ECG Risk Stratification"
 authors: "D. Shanmugam, D. Blalock, J. Guttag"
-venue: "MLHC 2019" 
+venue: "Machine Learning for Healthcare (MLHC) 2019"
 external-url: "https://arxiv.org/abs/1812.00475"
 slides: "https://dmshanmugam.github.io/pdfs/ecg_mlhc_slides.pdf"
 poster: "https://dmshanmugam.github.io/pdfs/ecg_mlhc_poster.pdf"

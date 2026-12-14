@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "Coarse race data conceals disparities in clinical risk score performance"
 authors: "R. Movva*, D. Shanmugam*,  K. Hou, P. Pathak, J. Guttag, N. Garg, E. Pierson"
-venue: "MLHC 2023"
+venue: "Machine Learning for Healthcare (MLHC) 2023"
 external-url: "https://arxiv.org/abs/2304.09270"
 code: "https://github.com/rmovva/granular-race-disparities_MLHC23"
 ---

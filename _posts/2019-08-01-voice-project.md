@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "Learning from Few Subjects with Large Amounts of Voice Monitoring Data"
 authors: "Jose Javier Gonzalez Ortiz, Daryush Mehta, Jarrad Van Stan, Robert Hillman, John Guttag, Marzyeh Ghassemi "
-venue: "Machine Learning for Healthcare 2019"
+venue: "Machine Learning for Healthcare (MLHC) 2019"
 external-url: "https://josejg.com/papers/dvhm_mlhc2019.pdf"
 ---
 

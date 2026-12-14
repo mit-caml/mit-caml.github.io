@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "MultiverSeg: Scalable Interactive Segmentation of Biomedical Imaging Datasets with In-Context Guidance"
 authors: "Hallee E. Wong, Jose Javier Gonzalez Ortiz, John Guttag, Adrian V. Dalca"
-venue: "International Conference on Computer Vision (ICCV), 2025"
+venue: "International Conference on Computer Vision (ICCV) 2025"
 external-url: "https://arxiv.org/abs/2412.15058"
 code: "https://github.com/halleewong/MultiverSeg"
 website: "https://multiverseg.csail.mit.edu/"

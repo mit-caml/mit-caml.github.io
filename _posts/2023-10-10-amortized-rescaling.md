@@ -3,7 +3,7 @@ layout: post
 type: "publication"
 title:  "Scale-Space Hypernetworks for Efficient Biomedical Imaging "
 authors: "Jose Javier Gonzalez Ortiz, John Guttag, Adrian Dalca"
-venue: " NeurIPS 2023"
+venue: "Conference on Neural Information Processing Systems (NeurIPS) 2023"
 external-url: "https://arxiv.org/abs/2304.05448"
 code: "https://github.com/JJGO/scale-space-hypernetworks"
 ---
